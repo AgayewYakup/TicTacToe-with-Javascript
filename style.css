@@ -1,0 +1,72 @@
+body{
+    background-color: black;
+}
+*{
+    font-size: 1.8rem;
+    font-family: 'Courier New', Courier, monospace;
+}
+.container{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+    
+    padding: 20px;
+    background-color: black;
+    width: 700px;
+
+}
+.container2{
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+}
+.X , .O {
+    width: 100px;
+    height: 50px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid;
+}
+.container4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container3{
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.card{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(71, 71, 71);
+    margin: 1px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    user-select: none;
+    
+}
+.card:hover{
+    transition: .3s ease-in-out;
+    background-color: teal;
+}
+.reset{
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-image: linear-gradient(to left , aquamarine , teal);
+}
+.sp{
+    font-size: 7rem;
+    font-weight: 600;
+    font-family: 'Courier New', Courier, monospace;
+}
